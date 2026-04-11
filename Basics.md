@@ -1,12 +1,15 @@
-# Installing UPM
+# 1.1 - Installing UPM
 
 To install UPM, follow these instructions:
 
-> [!WARNING]
+> [!CAUTION]
 > UPM does not support x86_32 and never will.
 
-> [!WARNING]
+> [!CAUTION]
 > Python **needs** to be installed for UPM to install and work. Grab the installer from [here](https://www.python.org/ftp/python/3.14.4/python-3.14.4-amd64.exe)
+
+> [!CAUTION]
+> Versions of Python older than 3.6 will **NOT** work.
 
 ## Windows
 
@@ -64,4 +67,74 @@ UniROOT: C:\Windows\System32\drivers\opt\upm
 
 ...then it worked!
 
+> [!NOTE]
+> Another test you can run is ```upm install testpkg```. It doesn't install anything - just tests if UPM is properly parsing package info.
+
 Next we will learn how to use UPM to install packages.
+
+# 1.2 - Installing Packages
+
+> [!WARNING]
+> On fresh installs of UPM, it does not cache anything. Run ```upm update``` to refresh package listings.
+
+To install packages, run this command:
+
+```upm install package```
+
+Some linux packages we have are:
+```
+supertux
+```
+
+And for Windows:
+```
+bootice
+```
+
+# 1.3 - Searching for packages
+
+To search for packages, use ```upm search```. It's the same as ```upm install``` but with search instead of install. (e.g. ```upm search bootice```)
+
+# 1.4 - Adding repositories
+
+To add repositories, for instance, the universeOS Community Package Repositories, follow these instructions:
+
+## 1.4.1 - Windows
+
+Open the run box, then type in this command:
+
+```
+notepad C:\Windows\System32\drivers\opt\upm\etc\repos.json
+```
+Then do NOT just press enter. HOLD CTRL+SHIFT FIRST, THEN you can press enter. A UAC popup will appear for notepad. Click yes. Without this you would NOT be able to edit the configuration. Probably.
+
+It will look something like this:
+
+```
+{
+    "donottouch": "lemon",
+    "repos": {
+        "tzor": "https://universeOS-project.github.io/packages/tzor"
+    }
+}
+```
+
+To add uCRP, add a comma to the end of the last entry in repos, then type this under it:
+
+```
+"uCRP": "https://universeOS-project.github.io/uCRP"
+```
+
+It should look like this afterwards:
+
+```
+{
+    "donottouch": "lemon",
+    "repos": {
+        "tzor": "https://universeOS-project.github.io/packages/tzor",
+        "uCRP": "https://universeOS-project.github.io/uCRP"
+    }
+}
+```
+
+Then save and exit Notepad, run upm update, and you're done!
