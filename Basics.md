@@ -11,7 +11,7 @@ To install UPM, follow these instructions:
 > [!CAUTION]
 > Versions of Python older than 3.6 will **NOT** work.
 
-## Windows
+## 1.1.1 - Windows
 
 Open your terminal of choosing as an administrator and run this command:
 
@@ -23,7 +23,7 @@ curl https://raw.githubusercontent.com/universeOS-project/upm/refs/heads/main/in
 > If the above doesn't work, try replacing py with python or python3.
 > If it still doesn't work open an issue with the output.
 
-## Linux
+## 1.1.2 - Linux
 
 > [!WARNING]
 > Termux and Linux for ARM are not currently supported...yet.
@@ -36,11 +36,13 @@ curl https://raw.githubusercontent.com/universeOS-project/upm/refs/heads/main/in
 
 It will ask for your password because sudo. Type it in and let the installer install the installed version of UPM so it will be installed
 
+Next, run ```sudo chown -R $USER:$USER /opt/upm```. If the installer didn't take 5 eons it won't ask you for your user password. If it does just enter it again.
+
 > [!NOTE]
 > If the above doesn't work, try replacing python3 with py or python.
 > If it still doesn't work open an issue with the output.
 
-## Testing
+## 1.1.3 - Testing
 
 After the installer exits, reopen your terminal and run ```upm cheesecake```
 
@@ -119,6 +121,9 @@ It will look something like this:
 }
 ```
 
+> [!CAUTION]
+> DO NOT TOUCH THE LEMON. UPM WILL NOT WORK WITHOUT IT.
+
 To add uCRP, add a comma to the end of the last entry in repos, then type this under it:
 
 ```
@@ -138,3 +143,47 @@ It should look like this afterwards:
 ```
 
 Then save and exit Notepad, run upm update, and you're done!
+
+## 1.4.2 - Linux
+
+Open a terminal (such as Konsole) and run this command:
+
+```
+nano /opt/upm/etc/upm/repos.json
+```
+
+It will look something like this:
+
+```
+{
+    "donottouch": "lemon",
+    "repos": {
+        "tzor": "https://universeOS-project.github.io/packages/tzor"
+    }
+}
+```
+
+> [!CAUTION]
+> DO NOT TOUCH THE LEMON. UPM WILL NOT WORK WITHOUT IT.
+
+To add uCRP, add a comma to the end of the last entry in repos, then type this under it:
+
+```
+"uCRP": "https://universeOS-project.github.io/uCRP"
+```
+
+It should look like this afterwards:
+
+```
+{
+    "donottouch": "lemon",
+    "repos": {
+        "tzor": "https://universeOS-project.github.io/packages/tzor",
+        "uCRP": "https://universeOS-project.github.io/uCRP"
+    }
+}
+```
+
+Then press Ctrl+O, press enter, then press Ctrl+X.
+
+Now that you're back in your terminal, run ```upm update``` and you're done!
