@@ -77,7 +77,7 @@ Next we will learn how to use UPM to install packages.
 # 1.2 - Installing Packages
 
 > [!WARNING]
-> On fresh installs of UPM, it does not cache anything. Run ```upm update``` to refresh package listings.
+> On fresh installs of UPM, nothing is cached, including package listings. Run ```upm update``` to refresh package listings.
 
 To install packages, run this command:
 
@@ -142,7 +142,7 @@ It should look like this afterwards:
 }
 ```
 
-Then save and exit Notepad, run upm update, and you're done!
+Then save and exit Notepad, run ```upm update```, and you're done!
 
 ## 1.4.2 - Linux
 
