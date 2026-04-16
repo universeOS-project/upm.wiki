@@ -6,4 +6,4 @@ You can start here:
 
 * [Installing UPM](1-‐-Basics#11---installing-upm)
 * [Installing UPM - Windows](1-‐-Basics#111---windows)
-* [text](url)
+* [Installing packages](1-‐-Basics#12---installing-packages)
