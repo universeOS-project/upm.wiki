@@ -4,6 +4,6 @@ In this "short" wiki, we'll cover the basics, the intermediately, and the expert
 
 You can start here:
 
-* [text](url)
+* [Getting started with UPM](1-‐-Basics#11---installing-upm)
 * [text](url)
 * [text](url)
