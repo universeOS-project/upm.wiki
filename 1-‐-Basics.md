@@ -23,10 +23,10 @@ curl https://raw.githubusercontent.com/universeOS-project/upm/refs/heads/main/in
 > If the above doesn't work, try replacing py with python or python3.
 > If it still doesn't work open an issue with the output.
 
-## 1.1.2 - Linux
+## 1.1.2 - Linux or Linux for ARM
 
 > [!WARNING]
-> Termux and Linux for ARM are not currently supported...yet.
+> Termux is not currently supported...yet.
 
 Open your terminal of choosing and run this command:
 
@@ -88,6 +88,12 @@ Some linux packages we have are:
 supertux
 ```
 
+And for linux on ARM:
+```
+muvm-bin
+fex-bin
+```
+
 And for Windows:
 ```
 bootice
@@ -144,7 +150,7 @@ It should look like this afterwards:
 
 Then save and exit Notepad, run ```upm update```, and you're done!
 
-## 1.4.2 - Linux
+## 1.4.2 - Linux or Linux on ARM
 
 Open a terminal (such as Konsole) and run this command:
 
