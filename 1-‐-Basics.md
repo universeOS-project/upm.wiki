@@ -13,6 +13,9 @@ To install UPM, follow these instructions:
 
 ## 1.1.1 - Windows
 
+> [!CAUTION]
+> At minimum, to use this guide (for Windows), you need to have at least Windows 10.
+
 Open your terminal of choosing as an administrator and run this command:
 
 ```
