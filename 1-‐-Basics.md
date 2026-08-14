@@ -102,6 +102,8 @@ And for Windows:
 bootice
 ```
 
+Do note that this list might be missing packages.
+
 # 1.3 - Searching for packages
 
 To search for packages, use ```upm search```. It's the same as ```upm install``` but with search instead of install. (e.g. ```upm search bootice```)
