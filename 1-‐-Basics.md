@@ -14,7 +14,7 @@ To install UPM, follow these instructions:
 ## 1.1.1 - Windows
 
 > [!CAUTION]
-> At minimum, to use this guide (for Windows), you need to have at least Windows 10.
+> At minimum, to use this guide (for Windows), you need to have at least Windows 10. You can manually install UPM, but **some software might not run on Windows 7.** The minimum potential support is Windows Vista, but it **has not been tested.** If you encounter any issues with Windows Vista or Windows 7 open an issue and we'll take a look into it.
 
 Open your terminal of choosing as an administrator and run this command:
 
@@ -107,6 +107,9 @@ Do note that this list might be missing packages.
 # 1.3 - Searching for packages
 
 To search for packages, use ```upm search```. It's the same as ```upm install``` but with search instead of install. (e.g. ```upm search bootice```)
+
+> [!WARNING]
+> Search is incredibly half-baked. It isn't helpful at all.
 
 # 1.4 - Adding repositories
 
